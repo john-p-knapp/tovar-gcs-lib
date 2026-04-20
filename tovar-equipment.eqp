@@ -1,0 +1,53 @@
+{
+	"version": 5,
+	"rows": [
+		{
+			"id": "eWPbhWS3dywboGBAp",
+			"description": "Seal - Flight",
+			"reference": "M145",
+			"legality_class": "4",
+			"quantity": 1,
+			"equipped": true,
+			"calc": {
+				"value": 0,
+				"extended_value": 0,
+				"weight": "0 lb",
+				"extended_weight": "0 lb"
+			}
+		},
+		{
+			"id": "e42OIWDem2Oc5VtRM",
+			"description": "Seal - Major Healing",
+			"reference": "M91",
+			"tech_level": "3",
+			"legality_class": "4",
+			"ignore_weight_for_skills": true,
+			"quantity": 1,
+			"equipped": true,
+			"calc": {
+				"value": 0,
+				"extended_value": 0,
+				"weight": "0 lb",
+				"extended_weight": "0 lb",
+				"extended_weight_for_skills": "0 lb"
+			}
+		},
+		{
+			"id": "ewXQGTXW-GcNzpihL",
+			"description": "Seal - Minor Healing",
+			"reference": "M91",
+			"tech_level": "3",
+			"legality_class": "4",
+			"ignore_weight_for_skills": true,
+			"quantity": 1,
+			"equipped": true,
+			"calc": {
+				"value": 0,
+				"extended_value": 0,
+				"weight": "0 lb",
+				"extended_weight": "0 lb",
+				"extended_weight_for_skills": "0 lb"
+			}
+		}
+	]
+}
